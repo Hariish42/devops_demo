@@ -11,7 +11,7 @@ def test_home():
 
     assert response.status_code == 200
     assert response.json() == {
-        "message": "Hello from DevOps CI/CD"
+        "message": "Hello from test DevOps CI/CD"
     }
 
 
