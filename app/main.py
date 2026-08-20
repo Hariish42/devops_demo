@@ -5,7 +5,7 @@ app = FastAPI()
 
 @app.get("/")
 def home():
-    return {"message": "Hello from DevOps CI/CD"}
+    return {"message": "Hello from test DevOps CI/CD"}
 
 
 @app.get("/health")
